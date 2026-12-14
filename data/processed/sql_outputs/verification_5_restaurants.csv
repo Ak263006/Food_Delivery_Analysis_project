@@ -1,0 +1,6 @@
+restaurant_id,restaurant_name,orders_checked,python_avg_delivery_min,sql_avg_delivery_min,delivery_time_match,python_avg_rating,sql_avg_rating,rating_match
+REST_001,Spice Garden Kitchen,196,41.57,41.57,True,4.59,4.59,True
+REST_002,Biryani Darbar,191,43.28,43.28,True,4.62,4.62,True
+REST_004,Dosa Plaza Express,192,39.16,39.16,True,4.72,4.72,True
+REST_008,Royal Mughlai,182,51.74,51.74,True,4.03,4.03,True
+REST_011,Saffron Table,213,40.15,40.15,True,4.73,4.73,True

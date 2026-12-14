@@ -1,0 +1,8 @@
+delay_cause,order_count,pct_of_all_orders,avg_delivery_time_min,avg_delay_minutes,avg_restaurant_rating,avg_delivery_rating
+On Time,2441,49.36,36.18,0.0,4.5,4.54
+Heavy Traffic,1207,24.41,52.83,9.92,4.24,4.31
+Bad Weather,560,11.32,52.49,9.51,4.25,4.32
+Restaurant Prep Delay,481,9.73,49.24,6.07,4.26,4.38
+Rider Unavailability,124,2.51,50.77,8.18,4.32,4.37
+Peak Hour Surge,91,1.84,48.4,4.9,4.24,4.38
+Long Distance,41,0.83,52.95,4.95,4.13,4.43

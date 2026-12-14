@@ -1,0 +1,14 @@
+{
+  "raw_row_count": 5075,
+  "duplicate_orders_removed": 75,
+  "invalid_delivery_time_removed": 13,
+  "extreme_delivery_outliers_removed": 42,
+  "missing_restaurant_rating_count": 171,
+  "missing_delivery_rating_count": 172,
+  "missing_both_ratings_count": 85,
+  "standardized_text_rows": 81,
+  "clean_row_count": 4945,
+  "iqr_lower_bound_min": 12.0,
+  "iqr_upper_bound_min": 76.0,
+  "max_valid_delivery_threshold_min": 120
+}

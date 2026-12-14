@@ -1,0 +1,61 @@
+// =============================================================================
+// DAX Measures for Power BI Food Delivery Analysis Model
+// =============================================================================
+
+Total Orders =
+COUNTROWS(fact_orders)
+
+Avg Delivery Time (Min) =
+AVERAGE(fact_orders[delivery_time_min])
+
+Avg Prep Time (Min) =
+AVERAGE(fact_orders[prep_time_min])
+
+Avg Restaurant Rating =
+AVERAGE(fact_orders[restaurant_rating])
+
+Avg Delivery Rating =
+AVERAGE(fact_orders[delivery_rating])
+
+Missing Restaurant Ratings =
+COUNTROWS(FILTER(fact_orders, ISBLANK(fact_orders[restaurant_rating])))
+
+On-Time Orders =
+SUM(fact_orders[is_on_time])
+
+On-Time SLA % =
+DIVIDE([On-Time Orders], [Total Orders], 0)
+
+Delayed Orders =
+SUM(fact_orders[is_delayed])
+
+Delay Rate % =
+DIVIDE([Delayed Orders], [Total Orders], 0)
+
+Avg Delay Minutes (All Orders) =
+AVERAGE(fact_orders[delay_minutes])
+
+Avg Delay Minutes (Delayed Only) =
+CALCULATE(
+    AVERAGE(fact_orders[delay_minutes]),
+    fact_orders[is_delayed] = 1
+)
+
+Total Net Revenue (INR) =
+SUM(fact_orders[net_order_value_inr])
+
+Average Order Value (INR) =
+DIVIDE([Total Net Revenue (INR)], [Total Orders], 0)
+
+Restaurant Quality Rank =
+IF(
+    [Total Orders] >= 50,
+    RANKX(
+        FILTER(ALL(dim_restaurant), CALCULATE([Total Orders]) >= 50),
+        [Avg Restaurant Rating] * 1000 - [Avg Delivery Time (Min)],
+        ,
+        DESC,
+        DENSE
+    ),
+    BLANK()
+)

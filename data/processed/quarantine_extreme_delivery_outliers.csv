@@ -1,0 +1,43 @@
+order_id,order_timestamp,customer_id,restaurant_id,restaurant_name,city,cuisine,rider_id,vehicle_type,distance_km,weather_condition,traffic_density,is_peak_hour,prep_time_min,delivery_time_min,promised_sla_min,delay_cause,restaurant_rating,delivery_rating,order_amount_inr,discount_inr,delivery_fee_inr,payment_method,order_status
+ORD_03821,2026-05-02 21:16:00,CUST_0755,REST_005,Tandoor Flames,Delhi,North Indian,RDR_097,Electric Scooter,11.2,Cloudy,Medium,1,21,278.0,48,Heavy Traffic,4.3,3.7,666.62,0.0,0.0,Cash on Delivery,Delivered
+ORD_02444,2026-04-18 13:48:00,CUST_0778,REST_009,Green Bowl Salads,Mumbai,Healthy,RDR_076,Motorcycle,8.86,Foggy,Medium,1,9,239.0,48,Rider Unavailability,4.7,5.0,1152.16,0.0,0.0,Credit Card,Delivered
+ORD_02491,2026-06-28 21:40:00,CUST_1093,REST_001,Spice Garden Kitchen,Bengaluru,North Indian,RDR_078,Scooter,10.76,Clear,Low,1,16,156.0,48,Bad Weather,4.7,4.3,752.4,150.48,0.0,UPI,Delivered
+ORD_04083,2026-02-17 12:08:00,CUST_0264,REST_014,Deccan Spice Route,Hyderabad,Biryani,RDR_047,Motorcycle,6.2,Clear,Medium,1,24,318.0,38,Rider Unavailability,3.9,4.5,1152.37,0.0,0.0,Wallet,Delivered
+ORD_00873,2026-01-26 13:50:00,CUST_0158,REST_023,Curry Leaf Bistro,Bengaluru,South Indian,RDR_009,Scooter,5.24,Clear,Low,1,13,232.0,38,Heavy Traffic,4.4,4.6,1260.58,126.06,0.0,Wallet,Delivered
+ORD_00741,2026-05-10 21:20:00,CUST_0896,REST_019,Chettinad Mess,Chennai,South Indian,RDR_005,Motorcycle,1.77,Rainy,Medium,1,13,281.0,38,Heavy Traffic,4.8,4.1,1186.15,0.0,0.0,Wallet,Delivered
+ORD_00358,2026-05-02 20:13:00,CUST_0853,REST_010,Noodle Nation,Hyderabad,Asian,RDR_089,Motorcycle,11.79,Clear,Low,1,22,143.0,48,Bad Weather,4.3,4.9,1384.89,138.49,0.0,Debit Card,Delivered
+ORD_01887,2026-03-21 13:48:00,CUST_0316,REST_007,Pizza Craft Studio,Pune,Italian,RDR_053,Scooter,3.27,Clear,High,1,21,176.0,38,Bad Weather,4.1,5.0,259.69,38.95,25.0,Wallet,Delivered
+ORD_04959,2026-03-14 15:54:00,CUST_0066,REST_008,Royal Mughlai,Delhi,Mughlai,RDR_032,Motorcycle,3.91,Clear,High,0,21,325.0,38,Rider Unavailability,4.3,4.6,631.46,94.72,0.0,Cash on Delivery,Delivered
+ORD_02278,2026-05-28 22:37:00,CUST_0338,REST_021,Midnight Cravings,Delhi,Fast Food,RDR_034,Motorcycle,7.09,Clear,High,0,20,339.0,48,Heavy Traffic,3.6,4.1,578.5,57.85,0.0,Credit Card,Delivered
+ORD_02051,2026-04-04 14:47:00,CUST_0481,REST_004,Dosa Plaza Express,Chennai,South Indian,RDR_044,Motorcycle,6.43,Clear,Medium,0,11,177.0,38,Rider Unavailability,4.6,4.1,608.12,91.22,0.0,Credit Card,Delivered
+ORD_01000,2026-02-14 15:10:00,CUST_0383,REST_001,Spice Garden Kitchen,Bengaluru,North Indian,RDR_074,Electric Scooter,6.39,Clear,Low,0,21,256.0,38,Bad Weather,4.8,4.7,1312.95,131.3,0.0,Credit Card,Delivered
+ORD_03319,2026-06-01 15:52:00,CUST_0835,REST_014,Deccan Spice Route,Hyderabad,Biryani,RDR_118,Motorcycle,7.1,Rainy,High,0,33,295.0,48,Rider Unavailability,4.0,4.6,727.36,0.0,0.0,UPI,Delivered
+ORD_02929,2026-02-27 21:55:00,CUST_1119,REST_008,Royal Mughlai,Delhi,Mughlai,RDR_041,Motorcycle,8.0,Clear,Medium,1,30,225.0,48,Bad Weather,3.8,4.6,1376.62,275.32,0.0,Debit Card,Delivered
+ORD_03293,2026-05-11 10:06:00,CUST_0864,REST_022,Nizam Kitchen,Hyderabad,Biryani,RDR_095,Scooter,9.79,Cloudy,Jam,0,22,305.0,48,Rider Unavailability,4.6,3.9,439.9,0.0,35.0,UPI,Delivered
+ORD_03155,2026-06-01 08:50:00,CUST_0334,REST_017,Pasta & Co.,Bengaluru,Italian,RDR_066,Motorcycle,2.62,Clear,Low,0,16,254.0,38,Bad Weather,4.6,4.2,1210.2,181.53,0.0,UPI,Delivered
+ORD_01506,2026-03-21 14:21:00,CUST_1062,REST_025,Marine Drive Grill,Mumbai,Seafood,RDR_019,Electric Scooter,12.37,Clear,High,0,22,261.0,48,Rider Unavailability,5.0,4.3,1042.86,0.0,0.0,UPI,Delivered
+ORD_04153,2026-02-18 20:52:00,CUST_0518,REST_023,Curry Leaf Bistro,Bengaluru,South Indian,RDR_010,Electric Scooter,11.02,Clear,High,1,14,341.0,48,Heavy Traffic,4.0,4.2,143.45,0.0,25.0,UPI,Delivered
+ORD_03055,2026-03-07 13:49:00,CUST_0101,REST_002,Biryani Darbar,Hyderabad,Biryani,RDR_019,Motorcycle,2.3,Rainy,Medium,1,22,286.0,38,Heavy Traffic,4.2,4.1,942.52,188.5,0.0,Credit Card,Delivered
+ORD_04204,2026-06-09 21:35:00,CUST_0007,REST_011,Saffron Table,Bengaluru,North Indian,RDR_006,Electric Scooter,2.65,Rainy,Low,1,12,272.0,38,Heavy Traffic,4.7,4.7,152.4,30.48,25.0,Debit Card,Delivered
+ORD_04501,2026-06-01 13:22:00,CUST_0869,REST_012,Bombay Pav Bhaji Co.,Mumbai,Street Food,RDR_062,Motorcycle,2.1,Clear,Medium,1,14,353.0,38,Heavy Traffic,4.6,4.9,1139.25,0.0,0.0,Wallet,Delivered
+ORD_04474,2026-04-03 13:29:00,CUST_0894,REST_009,Green Bowl Salads,Mumbai,Healthy,RDR_032,Scooter,9.46,Clear,Medium,1,20,213.0,48,Rider Unavailability,4.7,3.9,675.88,0.0,0.0,Cash on Delivery,Delivered
+ORD_04722,2026-04-02 14:17:00,CUST_1122,REST_019,Chettinad Mess,Chennai,South Indian,RDR_106,Motorcycle,6.89,Clear,Low,0,21,321.0,48,Rider Unavailability,4.8,3.9,1211.87,121.19,0.0,Credit Card,Delivered
+ORD_00542,2026-03-18 14:00:00,CUST_0943,REST_001,Spice Garden Kitchen,Bengaluru,North Indian,RDR_043,Motorcycle,1.1,Clear,High,0,19,296.0,38,Rider Unavailability,4.0,4.4,678.04,101.71,0.0,UPI,Delivered
+ORD_00882,2026-02-26 09:19:00,CUST_0565,REST_013,Madras Filter Cafe,Chennai,South Indian,RDR_051,Motorcycle,3.23,Clear,Low,0,19,338.0,38,Heavy Traffic,4.3,4.8,1437.46,0.0,0.0,UPI,Delivered
+ORD_01656,2026-06-25 20:38:00,CUST_0662,REST_002,Biryani Darbar,Hyderabad,Biryani,RDR_092,Scooter,7.54,Cloudy,Medium,1,24,356.0,48,Heavy Traffic,4.5,4.3,311.2,0.0,45.0,Wallet,Delivered
+ORD_02176,2026-05-11 22:40:00,CUST_1109,REST_020,Himalayan Momo House,Pune,Tibetan,RDR_054,Motorcycle,5.5,Clear,Jam,0,11,230.0,38,Rider Unavailability,4.4,4.3,627.22,94.08,0.0,Wallet,Delivered
+ORD_02257,2026-01-20 15:03:00,CUST_0303,REST_008,Royal Mughlai,Delhi,Mughlai,RDR_117,Motorcycle,11.31,Rainy,High,0,33,287.0,48,Rider Unavailability,3.5,4.5,1249.75,0.0,0.0,Cash on Delivery,Delivered
+ORD_00261,2026-02-13 19:23:00,CUST_0475,REST_023,Curry Leaf Bistro,Bengaluru,South Indian,RDR_079,Motorcycle,4.17,Clear,Low,1,17,221.0,38,Heavy Traffic,4.2,4.7,160.13,0.0,25.0,Wallet,Delivered
+ORD_02228,2026-05-11 21:43:00,CUST_1015,REST_009,Green Bowl Salads,Mumbai,Healthy,RDR_100,Motorcycle,10.77,Clear,Medium,1,20,343.0,48,Heavy Traffic,4.9,4.1,751.57,0.0,0.0,UPI,Delivered
+ORD_03489,2026-01-30 19:00:00,CUST_0186,REST_020,Himalayan Momo House,Pune,Tibetan,RDR_009,Scooter,10.12,Clear,Medium,1,12,309.0,48,Heavy Traffic,4.8,4.4,540.41,54.04,0.0,Credit Card,Delivered
+ORD_02140,2026-03-19 20:56:00,CUST_0502,REST_016,Kebab Central,Delhi,Mughlai,RDR_081,Scooter,2.9,Clear,Medium,1,23,332.0,38,Heavy Traffic,3.7,4.6,1020.29,0.0,0.0,Debit Card,Delivered
+ORD_03469,2026-04-17 11:55:00,CUST_0383,REST_015,Punjabi Tadka Hub,Pune,North Indian,RDR_073,Scooter,5.22,Clear,Low,0,26,203.0,38,Rider Unavailability,4.4,4.6,1405.33,140.53,0.0,UPI,Delivered
+ORD_03785,2026-04-27 19:12:00,CUST_0541,REST_015,Punjabi Tadka Hub,Pune,North Indian,RDR_087,Scooter,1.3,Clear,High,1,16,284.0,38,Rider Unavailability,4.0,4.7,1035.65,0.0,0.0,Debit Card,Delivered
+ORD_04248,2026-04-16 15:28:00,CUST_1038,REST_015,Punjabi Tadka Hub,Pune,North Indian,RDR_002,Motorcycle,7.65,Rainy,High,0,18,215.0,48,Rider Unavailability,4.4,4.6,1016.34,152.45,0.0,Wallet,Delivered
+ORD_00333,2026-05-23 11:28:00,CUST_0949,REST_019,Chettinad Mess,Chennai,South Indian,RDR_042,Motorcycle,2.25,Clear,Jam,0,21,302.0,38,Heavy Traffic,4.4,4.9,220.54,0.0,25.0,Wallet,Delivered
+ORD_01035,2026-03-07 13:32:00,CUST_0510,REST_006,Wok & Roll,Bengaluru,Chinese,RDR_006,Scooter,11.47,Clear,Medium,1,17,283.0,48,Rider Unavailability,4.3,4.0,483.46,96.69,25.0,Cash on Delivery,Delivered
+ORD_04345,2026-03-18 12:50:00,CUST_0354,REST_013,Madras Filter Cafe,Chennai,South Indian,RDR_078,Scooter,9.78,Cloudy,Medium,1,7,336.0,48,Heavy Traffic,4.5,4.9,234.65,23.47,35.0,Credit Card,Delivered
+ORD_02981,2026-06-28 13:13:00,CUST_0976,REST_015,Punjabi Tadka Hub,Pune,North Indian,RDR_103,Electric Scooter,10.14,Foggy,Low,1,22,214.0,48,Bad Weather,4.0,4.5,201.98,0.0,25.0,Cash on Delivery,Delivered
+ORD_04625,2026-02-25 10:46:00,CUST_0687,REST_024,Crust & Cheese,Pune,Italian,RDR_103,Electric Scooter,1.77,Clear,Low,0,28,262.0,38,Rider Unavailability,3.9,4.6,729.58,0.0,0.0,UPI,Delivered
+ORD_00919,2026-03-04 20:42:00,CUST_0517,REST_010,Noodle Nation,Hyderabad,Asian,RDR_104,Scooter,7.09,Stormy,High,1,15,254.0,48,Heavy Traffic,4.8,4.3,568.86,113.77,0.0,Cash on Delivery,Delivered
+ORD_01126,2026-05-05 19:14:00,CUST_0484,REST_004,Dosa Plaza Express,Chennai,South Indian,RDR_001,Motorcycle,7.46,Rainy,Jam,1,11,333.0,48,Rider Unavailability,,,368.61,0.0,45.0,Debit Card,Delivered

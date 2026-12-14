@@ -1,0 +1,11 @@
+restaurant_id,restaurant_name,city,cuisine,total_orders,avg_restaurant_rating,avg_delivery_time_min,on_time_pct,total_revenue_inr,quality_rank
+REST_011,Saffron Table,Bengaluru,North Indian,213,4.73,40.15,65.26,162064.76,1
+REST_004,Dosa Plaza Express,Chennai,South Indian,192,4.72,39.16,70.31,140159.39,2
+REST_009,Green Bowl Salads,Mumbai,Healthy,201,4.66,38.59,72.64,149876.05,3
+REST_019,Chettinad Mess,Chennai,South Indian,222,4.65,42.4,56.31,165767.01,4
+REST_002,Biryani Darbar,Hyderabad,Biryani,191,4.62,43.28,46.07,144757.1,5
+REST_001,Spice Garden Kitchen,Bengaluru,North Indian,196,4.59,41.57,64.29,146645.14,6
+REST_013,Madras Filter Cafe,Chennai,South Indian,196,4.57,37.53,77.55,144163.02,7
+REST_020,Himalayan Momo House,Pune,Tibetan,189,4.56,40.39,65.61,134121.06,8
+REST_007,Pizza Craft Studio,Pune,Italian,184,4.54,44.76,47.28,129496.47,9
+REST_025,Marine Drive Grill,Mumbai,Seafood,193,4.52,44.39,47.15,137083.87,10

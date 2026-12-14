@@ -1,0 +1,26 @@
+restaurant_id,restaurant_name,city,cuisine,total_orders,avg_delivery_time_min,avg_prep_time_min,avg_restaurant_rating,avg_delivery_rating,missing_rest_ratings,on_time_pct,total_revenue_inr
+REST_011,Saffron Table,Bengaluru,North Indian,213,40.15,16.74,4.73,4.47,9,65.26,162064.76
+REST_004,Dosa Plaza Express,Chennai,South Indian,192,39.16,14.91,4.72,4.51,6,70.31,140159.39
+REST_009,Green Bowl Salads,Mumbai,Healthy,201,38.59,13.9,4.66,4.53,9,72.64,149876.05
+REST_019,Chettinad Mess,Chennai,South Indian,222,42.4,18.09,4.65,4.48,4,56.31,165767.01
+REST_002,Biryani Darbar,Hyderabad,Biryani,191,43.28,21.14,4.62,4.42,5,46.07,144757.1
+REST_001,Spice Garden Kitchen,Bengaluru,North Indian,196,41.57,18.77,4.59,4.47,4,64.29,146645.14
+REST_013,Madras Filter Cafe,Chennai,South Indian,196,37.53,13.09,4.57,4.5,6,77.55,144163.02
+REST_020,Himalayan Momo House,Pune,Tibetan,189,40.39,16.33,4.56,4.51,7,65.61,134121.06
+REST_007,Pizza Craft Studio,Pune,Italian,184,44.76,19.79,4.54,4.43,3,47.28,129496.47
+REST_025,Marine Drive Grill,Mumbai,Seafood,193,44.39,20.69,4.52,4.43,7,47.15,137083.87
+REST_012,Bombay Pav Bhaji Co.,Mumbai,Street Food,187,39.68,16.01,4.5,4.48,9,68.45,133102.5
+REST_017,Pasta & Co.,Bengaluru,Italian,220,43.57,18.8,4.46,4.46,11,53.18,161157.57
+REST_022,Nizam Kitchen,Hyderabad,Biryani,191,46.07,21.53,4.46,4.39,6,43.98,138573.55
+REST_003,Coastal Curry House,Mumbai,Seafood,207,48.11,22.75,4.42,4.36,7,34.3,150995.91
+REST_006,Wok & Roll,Bengaluru,Chinese,165,43.46,18.45,4.37,4.45,3,53.94,121263.14
+REST_018,Urban Burger Bar,Mumbai,Fast Food,201,41.31,17.0,4.36,4.48,7,59.7,148859.05
+REST_023,Curry Leaf Bistro,Bengaluru,South Indian,190,41.59,17.13,4.35,4.48,5,62.63,142164.07
+REST_005,Tandoor Flames,Delhi,North Indian,223,46.1,22.26,4.25,4.39,7,38.12,157407.85
+REST_015,Punjabi Tadka Hub,Pune,North Indian,189,44.44,20.83,4.24,4.49,7,48.15,141292.21
+REST_010,Noodle Nation,Hyderabad,Asian,224,43.21,19.11,4.14,4.44,13,54.02,170060.06
+REST_024,Crust & Cheese,Pune,Italian,185,47.65,23.09,4.11,4.4,4,34.59,128064.97
+REST_008,Royal Mughlai,Delhi,Mughlai,182,51.74,27.05,4.03,4.35,8,20.33,131570.55
+REST_014,Deccan Spice Route,Hyderabad,Biryani,192,51.22,28.35,3.92,4.33,5,16.15,140266.23
+REST_016,Kebab Central,Delhi,Mughlai,207,53.16,29.15,3.75,4.31,9,9.18,154377.86
+REST_021,Midnight Cravings,Delhi,Fast Food,205,48.83,25.42,3.71,4.35,10,25.37,158195.33

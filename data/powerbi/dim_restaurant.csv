@@ -1,0 +1,26 @@
+restaurant_id,restaurant_name,city,cuisine
+REST_001,Spice Garden Kitchen,Bengaluru,North Indian
+REST_002,Biryani Darbar,Hyderabad,Biryani
+REST_003,Coastal Curry House,Mumbai,Seafood
+REST_004,Dosa Plaza Express,Chennai,South Indian
+REST_005,Tandoor Flames,Delhi,North Indian
+REST_006,Wok & Roll,Bengaluru,Chinese
+REST_007,Pizza Craft Studio,Pune,Italian
+REST_008,Royal Mughlai,Delhi,Mughlai
+REST_009,Green Bowl Salads,Mumbai,Healthy
+REST_010,Noodle Nation,Hyderabad,Asian
+REST_011,Saffron Table,Bengaluru,North Indian
+REST_012,Bombay Pav Bhaji Co.,Mumbai,Street Food
+REST_013,Madras Filter Cafe,Chennai,South Indian
+REST_014,Deccan Spice Route,Hyderabad,Biryani
+REST_015,Punjabi Tadka Hub,Pune,North Indian
+REST_016,Kebab Central,Delhi,Mughlai
+REST_017,Pasta & Co.,Bengaluru,Italian
+REST_018,Urban Burger Bar,Mumbai,Fast Food
+REST_019,Chettinad Mess,Chennai,South Indian
+REST_020,Himalayan Momo House,Pune,Tibetan
+REST_021,Midnight Cravings,Delhi,Fast Food
+REST_022,Nizam Kitchen,Hyderabad,Biryani
+REST_023,Curry Leaf Bistro,Bengaluru,South Indian
+REST_024,Crust & Cheese,Pune,Italian
+REST_025,Marine Drive Grill,Mumbai,Seafood

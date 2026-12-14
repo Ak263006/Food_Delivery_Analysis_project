@@ -1,0 +1,12 @@
+{
+  "row_count_reconciled_raw_to_clean": true,
+  "row_count_reconciled_clean_to_sql": true,
+  "clean_orders": 4945,
+  "sql_orders": 4945,
+  "all_5_sample_restaurants_matched": true,
+  "top10_count": 10,
+  "overall_avg_delivery_min": 44.09,
+  "overall_avg_restaurant_rating": 4.37,
+  "overall_on_time_pct": 49.36,
+  "total_revenue_inr": 3631484.72
+}

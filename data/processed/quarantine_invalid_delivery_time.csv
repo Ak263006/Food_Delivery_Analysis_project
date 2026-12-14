@@ -1,0 +1,14 @@
+order_id,order_timestamp,customer_id,restaurant_id,restaurant_name,city,cuisine,rider_id,vehicle_type,distance_km,weather_condition,traffic_density,is_peak_hour,prep_time_min,delivery_time_min,promised_sla_min,delay_cause,restaurant_rating,delivery_rating,order_amount_inr,discount_inr,delivery_fee_inr,payment_method,order_status
+ORD_03492,2026-03-20 15:33:00,CUST_0292,REST_010,Noodle Nation,Hyderabad,Asian,RDR_069,Electric Scooter,9.21,Rainy,Low,0,25,-5.0,48,Restaurant Prep Delay,,4.6,1274.85,0.0,0.0,Wallet,Delivered
+ORD_04302,2026-01-27 16:02:00,CUST_0164,REST_025,Marine Drive Grill,Mumbai,Seafood,RDR_087,Electric Scooter,5.52,Clear,Medium,0,24,,38,On Time,4.6,3.9,770.63,0.0,0.0,Wallet,Delivered
+ORD_04798,2026-05-09 15:08:00,CUST_0897,REST_020,Himalayan Momo House,Pune,Tibetan,RDR_068,Motorcycle,3.65,Foggy,Low,0,14,-5.0,38,On Time,5.0,5.0,344.21,68.84,35.0,Wallet,Delivered
+ORD_04743,2026-02-26 14:38:00,CUST_0865,REST_002,Biryani Darbar,Hyderabad,Biryani,RDR_019,Motorcycle,2.24,Cloudy,Medium,0,17,-5.0,38,On Time,4.7,3.9,502.3,75.34,0.0,Debit Card,Delivered
+ORD_02037,2026-04-29 21:08:00,CUST_0581,REST_005,Tandoor Flames,Delhi,North Indian,RDR_103,Motorcycle,1.74,Clear,Low,1,27,-5.0,38,On Time,4.1,4.4,373.03,55.95,45.0,Credit Card,Delivered
+ORD_00858,2026-03-20 21:30:00,CUST_0670,REST_018,Urban Burger Bar,Mumbai,Fast Food,RDR_118,Electric Scooter,7.78,Cloudy,Medium,1,19,0.0,48,Peak Hour Surge,3.9,4.0,319.82,31.98,25.0,Cash on Delivery,Delivered
+ORD_00305,2026-06-17 12:34:00,CUST_0270,REST_018,Urban Burger Bar,Mumbai,Fast Food,RDR_027,Motorcycle,9.11,Cloudy,Low,1,19,,48,On Time,5.0,4.5,330.15,66.03,25.0,Debit Card,Delivered
+ORD_00191,2026-04-16 17:24:00,CUST_0860,REST_015,Punjabi Tadka Hub,Pune,North Indian,RDR_022,Electric Scooter,10.07,Clear,Medium,0,24,,48,Restaurant Prep Delay,4.3,4.8,1186.94,0.0,0.0,Debit Card,Delivered
+ORD_03590,2026-04-12 19:30:00,CUST_1046,REST_021,Midnight Cravings,Delhi,Fast Food,RDR_012,Scooter,3.8,Rainy,Medium,1,23,-5.0,38,Bad Weather,4.1,4.7,907.28,90.73,0.0,Credit Card,Delivered
+ORD_04601,2026-01-19 12:08:00,CUST_0358,REST_006,Wok & Roll,Bengaluru,Chinese,RDR_005,Electric Scooter,2.71,Clear,Low,1,20,-5.0,38,On Time,4.7,4.4,1111.31,222.26,0.0,Wallet,Delivered
+ORD_02076,2026-04-03 19:57:00,CUST_0814,REST_005,Tandoor Flames,Delhi,North Indian,RDR_018,Motorcycle,8.88,Rainy,High,1,28,-12.0,48,Heavy Traffic,3.8,4.6,442.79,88.56,35.0,Credit Card,Delivered
+ORD_03341,2026-03-15 16:05:00,CUST_0114,REST_020,Himalayan Momo House,Pune,Tibetan,RDR_034,Scooter,2.92,Clear,High,0,20,,38,On Time,4.9,4.6,1187.3,0.0,0.0,Credit Card,Delivered
+ORD_02301,2026-05-10 11:45:00,CUST_0529,REST_014,Deccan Spice Route,Hyderabad,Biryani,RDR_019,Scooter,10.94,Cloudy,High,0,28,,48,Heavy Traffic,3.3,4.4,954.68,190.94,0.0,Debit Card,Delivered

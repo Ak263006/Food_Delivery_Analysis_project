@@ -1,0 +1,7 @@
+city,total_orders,avg_delivery_time_min,avg_restaurant_rating,on_time_pct,total_revenue_inr
+Mumbai,989,42.47,4.49,56.22,719917.38
+Bengaluru,984,42.03,4.5,59.96,733294.68
+Delhi,817,49.83,3.94,23.62,601551.59
+Hyderabad,798,45.84,4.28,40.6,593656.94
+Pune,747,44.29,4.36,49.0,532974.71
+Chennai,610,39.81,4.65,67.54,450089.42
