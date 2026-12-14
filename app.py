@@ -68,9 +68,11 @@ def serve_dashboard(port: int = 8501) -> None:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Food Delivery Analysis Runner")
     parser.add_argument("--serve", action="store_true", help="Serve the interactive dashboard locally after pipeline run")
+    parser.add_argument("--serve-only", action="store_true", help="Serve the already-built dashboard without re-running ETL")
     parser.add_argument("--port", type=int, default=8501, help="Local HTTP server port (default: 8501)")
     args = parser.parse_args()
 
-    run_full_pipeline()
-    if args.serve:
+    if not args.serve_only:
+        run_full_pipeline()
+    if args.serve or args.serve_only:
         serve_dashboard(args.port)
